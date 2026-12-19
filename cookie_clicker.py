@@ -11,7 +11,6 @@ options = Options()
 options.binary_location = r"C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe"
 
 driver = webdriver.Chrome(options=options)
-driver.maximize_window()
 driver.get("https://games-online.io/game/cake-maker/")
 
 cookie_id = "bigCookie"
